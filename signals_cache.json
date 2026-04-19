@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-04-19T19:43:33.515432+00:00",
+  "generated_at_ts": 1776627813,
+  "assets": {
+    "BTC": {
+      "price_usd": 75058.6,
+      "volume_24h_usd": 881.2836609,
+      "volatility_24h": 0.021576995806086983,
+      "momentum_5m": -0.008850001584601856,
+      "momentum_1m": -0.0017700003169203713,
+      "source": "public",
+      "spread_bps": 0.0133285972372842,
+      "bid_depth_1pct_usd": 179423.3481,
+      "ask_depth_1pct_usd": 884750.7172000001,
+      "book_imbalance": -0.597300337457818,
+      "liquidity_score": 0.9997334280552543,
+      "price_change_24h_pct": 0.0,
+      "arb_count": 0,
+      "max_arb_spread": 0.0
+    },
+    "ETH": {
+      "price_usd": 2299.64,
+      "volume_24h_usd": 22321.96120086,
+      "volatility_24h": 0.03101741194083165,
+      "momentum_5m": -0.021954186266087264,
+      "momentum_1m": -0.004390837253217453,
+      "source": "public",
+      "spread_bps": 0.04350389033634284,
+      "bid_depth_1pct_usd": 508600.28136,
+      "ask_depth_1pct_usd": 219377.64515,
+      "book_imbalance": 0.09792293408950244,
+      "liquidity_score": 0.9991299221932731,
+      "price_change_24h_pct": 0.0,
+      "arb_count": 0,
+      "max_arb_spread": 0.0
+    },
+    "SOL": {
+      "price_usd": 85.44,
+      "volume_24h_usd": 279248.63797935,
+      "volatility_24h": 0.030637112684228855,
+      "momentum_5m": -0.008471625855866357,
+      "momentum_1m": -0.0016943251711732715,
+      "source": "public",
+      "spread_bps": 1.171165895649718,
+      "bid_depth_1pct_usd": 879584.0775499999,
+      "ask_depth_1pct_usd": 838389.00794,
+      "book_imbalance": 0.25652156672878873,
+      "liquidity_score": 0.9765766820870057,
+      "price_change_24h_pct": 0.0,
+      "arb_count": 0,
+      "max_arb_spread": 0.0
+    }
+  }
+}
